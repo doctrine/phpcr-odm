@@ -43,10 +43,10 @@ class PrefetchHelper
         }
 
         if (count($uuids) > 0) {
-            $node->getSession()->getNodesByIdentifier($uuids); /* @phpstan-ignore-line */
+            $node->getSession()->getNodesByIdentifier($uuids);
         }
         if (count($paths) > 0) {
-            $node->getSession()->getNodes($paths); /* @phpstan-ignore-line */
+            $node->getSession()->getNodes($paths);
         }
     }
 
